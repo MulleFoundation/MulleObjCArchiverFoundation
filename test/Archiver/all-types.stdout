@@ -1,0 +1,10 @@
+bool=1 char=65 uchar=200
+short=-1234 ushort=54321 int=-123456 uint=123456
+long=-1234567890 ulong=1234567890
+longlong=-1234567890123 ulonglong=1234567890123
+float=1.5 double=2.5
+string=world object=object
+class=1 selector=1
+range=3,4 array=10,11,12,13
+byteslen=5 bytes=1,2,3,4,5
+vint=99 vdouble=9.5

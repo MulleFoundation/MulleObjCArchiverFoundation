@@ -1,0 +1,3 @@
+keyed: bool=1 int=42 int32=43 int64=44
+keyed: float=1.5 double=2.5 object=7
+keyed: byteslen=5 bytes=1,2,3,4,5 has=1

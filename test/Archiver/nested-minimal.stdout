@@ -1,0 +1,6 @@
+root copy[x][y]=z
+decode-time count=1
+snapshot=z
+after count=1
+after value[x][y]=z
+after snapshot=z

@@ -1,0 +1,6 @@
+nil nil=1
+empty nil=1
+garbage nil=1
+zerodata nil=1
+truncated nil=1
+valid nil=0

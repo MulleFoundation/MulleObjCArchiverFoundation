@@ -21,7 +21,7 @@
    struct mulle_pointerarray   regular;
    void                        *obj_index;
 
-   allocator = MulleObjCClassGetAllocator( self);
+   allocator = MulleObjCClassGetAllocator( (Class) self);
 
    _mulle_pointerarray_init( &regular, 1024, allocator);
    _mulle_pointerarray_add( &regular, (void *) 1848);

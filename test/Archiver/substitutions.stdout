@@ -1,0 +1,9 @@
+encoded-unsubstituted=(nil)
+encoded-name=Base
+encoded-as-Base isBase=1 x=42
+decoded-unsubstituted=(nil)
+decoded-name=Derived
+decoded-as-Derived isDerived=1 x=18
+class-decoded-name=Derived
+class-decoded-as-Derived isDerived=1 x=18
+replaced=world
