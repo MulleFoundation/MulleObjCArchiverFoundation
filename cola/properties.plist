@@ -10,7 +10,6 @@
       repo="MulleObjCArchiverFoundation";
       homepage="https://github.com/MulleFoundation/MulleObjCArchiverFoundation";
       license="BSD-3-Clause";
-      version="0.24.0";
    };
    dependencies =
    (
