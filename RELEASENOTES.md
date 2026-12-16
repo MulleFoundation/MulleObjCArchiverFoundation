@@ -2,6 +2,7 @@
 
 
 
+
 * document the shared class-level `globalClassNameSubstitutions` registry and the `+decodeClassName:asClassName:` / `+classNameDecodedForArchiveClassName:` accessors
 * document `-mulleSetSharesDecodedData:`, `-mulleSharesDecodedData` and `-mulleArchiveData` for sharing decoded data
 
